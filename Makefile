@@ -1,0 +1,15 @@
+
+TARGET = EBOOT
+OBJS = src/main.o
+
+CFLAGS = -O2 -G0 -Wall
+CXXFLAGS = $(CFLAGS)
+ASFLAGS = $(CFLAGS)
+
+BUILD_PRX = 1
+PSP_FW_VERSION = 660
+
+EXTRA_TARGETS = EBOOT.PBP
+PSP_EBOOT_TITLE = TikTok PSP
+
+include $(PSPSDK)/lib/build.mak
